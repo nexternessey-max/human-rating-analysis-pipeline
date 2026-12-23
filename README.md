@@ -60,6 +60,3 @@ You should see 27 tests and `OK`.
 
 ## Data
 VideoFeedback by He et al. (2024): `TIGER-Lab/VideoFeedback` on Hugging Face, Apache 2.0 licence. No videos are stored here.
-
-## Use of AI
-AI helped answer some questions while researcher was drafting `test_support_tools.py` and this README.
