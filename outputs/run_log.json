@@ -1,0 +1,41 @@
+{
+  "cleaning": {
+    "original": 680,
+    "dropped_missing": 22,
+    "dropped_out_of_range": 0,
+    "dropped_duplicate_id": 0,
+    "cleaned": 658
+  },
+  "rows": 658,
+  "groups": 653,
+  "config": {
+    "target": "temporal consistency",
+    "features": [
+      "visual quality",
+      "text-to-video alignment"
+    ],
+    "group": "text prompt",
+    "score_range": [
+      1,
+      4
+    ],
+    "min_rows": 300,
+    "cv_folds": 5,
+    "n_boot": 1000,
+    "seed": 1,
+    "id": "id",
+    "all_ratings": [
+      "visual quality",
+      "temporal consistency",
+      "dynamic degree",
+      "text-to-video alignment",
+      "factual consistency"
+    ]
+  },
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "sklearn": "1.6.1",
+  "pandas": "2.2.3",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39"
+}
