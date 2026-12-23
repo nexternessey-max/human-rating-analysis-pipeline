@@ -1,0 +1,6 @@
+,visual quality,temporal consistency,dynamic degree,text-to-video alignment,factual consistency
+visual quality,1.0,0.572,-0.054,0.23,0.633
+temporal consistency,0.572,1.0,-0.17,0.263,0.637
+dynamic degree,-0.054,-0.17,1.0,0.05,-0.106
+text-to-video alignment,0.23,0.263,0.05,1.0,0.277
+factual consistency,0.633,0.637,-0.106,0.277,1.0

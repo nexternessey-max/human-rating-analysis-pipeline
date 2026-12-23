@@ -1,0 +1,6 @@
+,count,mean,std,median,min,max
+visual quality,658.0,2.094,0.881,2.0,1.0,4.0
+temporal consistency,658.0,2.172,0.851,2.0,1.0,4.0
+dynamic degree,658.0,2.796,0.587,3.0,1.0,4.0
+text-to-video alignment,658.0,2.29,0.822,2.0,1.0,4.0
+factual consistency,658.0,1.976,0.949,2.0,1.0,4.0

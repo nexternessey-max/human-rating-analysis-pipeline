@@ -1,0 +1,4 @@
+model,mae,mae_sd,rmse,spearman,folds
+mean baseline,0.73,0.052,0.849,0.0,5
+ridge regression,0.582,0.041,0.679,0.58,5
+gradient boosting,0.592,0.036,0.682,0.573,5
